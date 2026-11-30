@@ -1,0 +1,82 @@
+Analiza statystyk postaci RPG z pomocą AI
+
+Pytanie zadane ChatGPT
+Na podstawie poniższych wyników programu w Pandas oceń, która klasa postaci wydaje się najsilniejsza i dlaczego. Uwzględnij atak, obronę oraz wygrane walki. Zaproponuj dokładnie jedną zmianę statystyk, która mogłaby poprawić balans gry.
+
+Wyniki programu przekazane do ChatGPT
+Dane początkowe
+   postac    klasa  atak  obrona  wygrane
+ Rycerz A Wojownik    70      90        6
+ Rycerz B Wojownik    75      85        7
+ Rycerz C Wojownik    65      95        5
+    Mag A      Mag    95      35        8
+    Mag B      Mag   100      30        7
+    Mag C      Mag    90      40        6
+Lucznik A  Lucznik    85      50        7
+Lucznik B  Lucznik    82      55        6
+Lucznik C  Lucznik    88      45        8
+
+Zadanie 1 — Nazwy postaci
+ Rycerz A
+ Rycerz B
+ Rycerz C
+    Mag A
+    Mag B
+    Mag C
+Lucznik A
+Lucznik B
+Lucznik C
+
+Zadanie 2 — Średni atak
+83.33
+
+Zadanie 3 — Największa liczba wygranych
+8
+
+Zadanie 4 — Atak Rycerza A po zmianie z 70 na 100
+Średni atak po zmianie: 86.67
+Średni atak po przywróceniu danych: 83.33
+
+Zadanie 5 — Co najmniej 7 wygranych
+   postac    klasa  atak  obrona  wygrane
+ Rycerz B Wojownik    75      85        7
+    Mag A      Mag    95      35        8
+    Mag B      Mag   100      30        7
+Lucznik A  Lucznik    85      50        7
+Lucznik C  Lucznik    88      45        8
+
+Zadanie 6 — Atak od największego do najmniejszego
+   postac    klasa  atak  obrona  wygrane
+    Mag B      Mag   100      30        7
+    Mag A      Mag    95      35        8
+    Mag C      Mag    90      40        6
+Lucznik C  Lucznik    88      45        8
+Lucznik A  Lucznik    85      50        7
+Lucznik B  Lucznik    82      55        6
+ Rycerz B Wojownik    75      85        7
+ Rycerz A Wojownik    70      90        6
+ Rycerz C Wojownik    65      95        5
+
+Zadanie 7 — Średni atak według klasy
+klasa
+Wojownik    70.0
+Mag         95.0
+Lucznik     85.0
+
+Dane początkowe — Średnie statystyki według klasy
+          atak  obrona  wygrane
+klasa                          
+Wojownik 70.00   90.00     6.00
+Mag      95.00   35.00     7.00
+Lucznik  85.00   50.00     7.00
+
+Zadanie 8 — Średni atak Magów po zmianie ataku Maga B ze 100 na 90
+91.67
+
+Odpowiedź ChatGPT
+Na podstawie danych początkowych Łucznik wydaje się najsilniejszą klasą pod względem połączenia skuteczności i obrony. Łucznicy i Magowie wygrali średnio po 7 walk, ale Łucznicy mają wyższą średnią obronę (50 wobec 35), przy średnim ataku 85. Magowie zadają potencjalnie więcej obrażeń, bo ich średni atak wynosi 95. Wojownicy mają najwyższą średnią obronę (90), ale najniższy średni atak (70) i najmniej wygranych (średnio 6). Po trzech postaciach na klasę i bez danych o liczbie rozegranych walk można porównać liczbę zwycięstw, ale nie da się rozstrzygnąć, która klasa ma najwyższy odsetek wygranych.
+
+Proponuję zwiększyć atak Rycerza A z 70 do 80. Podniosłoby to średni atak Wojowników z 70 do około 73.33, czyli dalej poniżej Łuczników (85) i Magów (95). Tę zmianę warto sprawdzić w porównywalnych walkach przed i po jej wprowadzeniu, ponieważ podane wyniki nie pokazują, jak zmieniłaby się liczba zwycięstw.
+
+Własny wniosek
+Zgadzam się z podniesieniem ataku Rycerza A do 80. Wojownicy mają najmniej wygranych mimo mocnej obrony, więc niewielkie wzmocnienie ataku wydaje mi się dobrym punktem wyjścia. Po zmianie porównałbym odsetek zwycięstw przy tej samej liczbie walk i podobnych przeciwnikach.
